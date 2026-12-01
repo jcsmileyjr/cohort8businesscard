@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens. Do not remove. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: the title shown on the browser tab -->
+  <title>Tim Montgonermy | Survival Game</title>
+
+  <style>
+    /* ===== EDIT YOUR COLORS HERE (the only place you need to change colors) ===== */
+    :root {
+      --primary: #d6007a;     /* EDIT: primary color = PINK (your name, contact buttons) */
+      --accent: #a8e10c;      /* EDIT: accent color = YELLOW-GREEN (top bar, photo ring, business name badge) */
+      --dark: #1f2937;        /* dark text used on top of the yellow-green so it stays readable */
+      --page-bg: #fde7f3;     /* EDIT: soft pink tint behind the card */
+      --card-bg: #ffffff;     /* EDIT: card background (white) */
+      --text: #374151;        /* body text color */
+    }
+
+    /* Resets spacing so sizes are predictable */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    /* The whole page: tinted background, card centered */
+    body {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif; /* one clean sans-serif font */
+      background: var(--page-bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+
+    /* The card */
+    .card {
+      width: 100%;
+      max-width: 400px;
+      background: var(--card-bg);
+      border-radius: 24px;
+      border-top: 10px solid var(--accent);
+      box-shadow: 0 12px 32px rgba(17, 24, 39, 0.18);
+      padding: 40px 28px 36px;
+      text-align: center;
+    }
+
+    /* Profile photo and its placeholder (both are circles) */
+    .profile-photo,
+    .photo-placeholder {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      margin: 0 auto 28px;
+      display: block;
+    }
+    .profile-photo { object-fit: cover; border: 4px solid var(--accent); }
+    .photo-placeholder {
+      background: #d1d5db;
+      color: #4b5563;
+      font-size: 2.6rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Name: the main heading, boldest text */
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+
+    /* Business name: subheading */
+    h2 {
+      display: inline-block;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--dark);
+      background: var(--accent);   /* yellow-green badge behind the business name */
+      padding: 6px 16px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 4px 0 12px;
+    }
+
+    /* Tagline: smaller text */
+    .tagline {
+      font-size: 1rem;
+      font-weight: 400;
+      font-style: italic;
+      margin-bottom: 32px;
+    }
+
+    /* Logo section */
+    .logo-section { margin-bottom: 32px; }
+    .logo {
+      display: block;
+      margin: 0 auto;
+      max-width: 160px;   /* modest size */
+      max-height: 100px;
+      width: auto;        /* width and height stay in proportion */
+      height: auto;       /* so the logo is never stretched */
+    }
+    .logo-placeholder {
+      width: 160px;
+      height: 90px;
+      margin: 0 auto;
+      border: 2px dashed #9ca3af;
+      border-radius: 10px;
+      color: #6b7280;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Phone and email */
+    .contact { display: grid; gap: 14px; }
+    .contact a {
+      display: block;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-weight: 600;
+      word-break: break-word;
+    }
+    .contact a:hover,
+    .contact a:focus { background: var(--accent); color: var(--dark); }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+
+    <!-- ===== 1. PROFILE PHOTO ===== -->
+    <!-- EDIT: "profile.jpg" is your photo's filename (it must be in the same folder as this file).
+         Change it if your file has a different name. -->
+    <img class="profile-photo" src="profile.jpg" alt="Portrait photo of Tim Montgonermy">
+
+    <!-- Optional: if you ever remove your photo, you can use this gray circle with initials instead.
+         To use it, delete the <img> line above and remove the arrows around the line below.
+    <div class="photo-placeholder" aria-label="Placeholder for Tim Montgonermy's profile photo">TM</div>
+    -->
+
+    <!-- ===== 2. NAME (main heading) ===== -->
+    <!-- EDIT: your name -->
+    <h1>Tim Montgonermy</h1>
+
+    <!-- ===== 3. BUSINESS NAME (subheading) ===== -->
+    <!-- EDIT: your business name -->
+    <h2>Survival Game</h2>
+
+    <!-- ===== 4. TAGLINE ===== -->
+    <!-- EDIT: your tagline -->
+    <p class="tagline">Stay Alive</p>
+
+    <!-- ===== 5. LOGO ===== -->
+    <section class="logo-section">
+      <!-- This dashed box shows until your logo is ready. -->
+      <div class="logo-placeholder">Logo goes here</div>
+
+      <!-- >>> SWAP THIS IN LATER <<<
+           When logo.png is in the same folder as this file:
+           1) Delete the <div class="logo-placeholder"> line above.
+           2) Remove the arrows from the line below (delete the "<!--" before it and the "-->" after it).
+           EDIT: "logo.png" is the logo filename. Change it if your file has a different name.
+
+      <img class="logo" src="logo.png" alt="Survival Game business logo">
+      -->
+    </section>
+
+    <!-- ===== 6 & 7. CONTACT INFO ===== -->
+    <div class="contact">
+      <!-- EDIT: phone number. The visible text AND the number after "tel:" (digits only, with country code 1) both need changing. -->
+      <a href="tel:+19011112222">901-111-2222</a>
+
+      <!-- EDIT: email address. Change it in BOTH places (after "mailto:" and in the visible text). -->
+      <a href="mailto:jcsmiley@perseverenow.org">jcsmiley@perseverenow.org</a>
+    </div>
+
+  </main>
+
+</body>
+</html>
